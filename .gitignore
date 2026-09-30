@@ -1,0 +1,5 @@
+# JetBrains IDE configuration — not part of the research artifact
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
