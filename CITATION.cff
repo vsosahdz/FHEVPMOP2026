@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying paper."
+title: "P-IMIA: code and data for the FCHEV energy economy parameter-dependent MOP"
+abstract: >-
+  Implementation of the Parameter-dependent Island-based Multi-Indicator Algorithm (P-IMIA)
+  together with the surrogate models, sampling sets and experimental results supporting the
+  study of fuel-cell hybrid electric vehicle energy economy under variable vehicle mass.
+type: software
+license: MIT
+authors:
+  - family-names: "Sánchez Spínola"
+    given-names: "Luis Fernando"
+    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
+  - family-names: "Pescador Rojas"
+    given-names: "Miriam"
+    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
+  - family-names: "Manoatl López"
+    given-names: "Edgar"
+    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
+  - family-names: "Sosa Hernández"
+    given-names: "Víctor Adrián"
+    email: vsosa@tec.mx
+    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
+keywords:
+  - multi-objective optimization
+  - parameter-dependent optimization
+  - surrogate-assisted evolutionary algorithms
+  - fuel-cell hybrid electric vehicles
+  - hypervolume
