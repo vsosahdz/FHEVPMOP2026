@@ -52,5 +52,5 @@ for i in range(1, 7):
                indicators=['HV', 'R2', 'EpsPlus', 'DeltaP', 'IGDPlus'])
     pop, nds, hv = run()
     simulation_time = time.time() - start_time
-    # save_data(pop, nds, hv)
+    save_data(pop, nds, hv)
     np.savetxt(X=[simulation_time], fname=f'../LastOne/{algorithm.upper()}/exp{experiment}.txt')

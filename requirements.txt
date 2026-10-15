@@ -1,0 +1,7 @@
+# scikit-learn must be 1.3.x: the tree-based surrogate pickles predate 1.4,
+# which added DecisionTreeRegressor.monotonic_cst, and fail to load on newer versions.
+scikit-learn==1.3.2
+pymoo>=0.6
+numpy
+pandas
+joblib

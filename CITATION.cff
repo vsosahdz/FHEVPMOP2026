@@ -7,6 +7,9 @@ abstract: >-
   study of fuel-cell hybrid electric vehicle energy economy under variable vehicle mass.
 type: software
 license: MIT
+version: "1.1.0"
+date-released: "2026-10-15"
+repository-code: "https://github.com/vsosahdz/FHEVPMOP2026"
 authors:
   - family-names: "Sánchez Spínola"
     given-names: "Luis Fernando"
