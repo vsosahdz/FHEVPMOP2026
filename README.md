@@ -5,7 +5,7 @@
 Research artifact for:
 
 > Sánchez Spínola, L. F., Pescador Rojas, M., Manoatl López, E., Sosa Hernández, V. A.
-> *Island-based multi-indicator optimization of FCHEV energy economy under variable vehicle mass.*
+> *Island-based multi-indicator optimization of fuel-cell hybrid electric vehicle energy economy under variable vehicle mass.*
 > Applied Soft Computing (submitted).
 
 ---
@@ -113,6 +113,11 @@ demand of the composite driving cycle and were discarded during sampling.
 which is not distributed here. The surrogates, the optimization and every result in the paper are
 reproducible from the data and code in this repository; retraining the surrogates on a different
 sampling design is what would require the model itself.
+
+## Use of AI tools
+
+Claude (Anthropic) was used to prepare this repository, validating the code and scripts to ensure
+that the code developed by the authors is reproducible.
 
 ## Citing
 
