@@ -2,12 +2,6 @@
 
 <https://github.com/vsosahdz/FHEVPMOP2026>
 
-Research artifact for:
-
-> Sánchez Spínola, L. F., Pescador Rojas, M., Manoatl López, E., Sosa Hernández, V. A.
-> *Island-based multi-indicator optimization of fuel-cell hybrid electric vehicle energy economy under variable vehicle mass.*
-> Applied Soft Computing (submitted).
-
 ---
 
 ## What is here
