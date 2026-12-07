@@ -1,7 +1,5 @@
 # P-IMIA — code and data for the FCHEV energy economy PMOP
 
-<https://github.com/vsosahdz/FHEVPMOP2026>
-
 ---
 
 ## What is here
