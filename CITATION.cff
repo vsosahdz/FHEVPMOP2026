@@ -9,21 +9,8 @@ type: software
 license: MIT
 version: "1.1.0"
 date-released: "2026-10-15"
-repository-code: "https://github.com/vsosahdz/FHEVPMOP2026"
 authors:
-  - family-names: "Sánchez Spínola"
-    given-names: "Luis Fernando"
-    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
-  - family-names: "Pescador Rojas"
-    given-names: "Miriam"
-    affiliation: "Escuela Superior de Cómputo, Instituto Politécnico Nacional"
-  - family-names: "Manoatl López"
-    given-names: "Edgar"
-    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
-  - family-names: "Sosa Hernández"
-    given-names: "Víctor Adrián"
-    email: vsosa@tec.mx
-    affiliation: "Tecnologico de Monterrey, School of Engineering and Sciences"
+  - name: "Anonymous authors"
 keywords:
   - multi-objective optimization
   - parameter-dependent optimization

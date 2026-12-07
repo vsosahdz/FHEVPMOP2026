@@ -35,8 +35,9 @@ is a slightly earlier snapshot than the final runs.
 
 Usage
 -----
-    git clone --depth 1 https://github.com/a01746138/ProcesoCreativo.git
-    python3 tools/recompute_hypervolume.py ProcesoCreativo/MOEARuns
+    python3 MOEAAnalysis/recompute_hypervolume.py MOEARuns
+
+from the root of the artifact repository.
 
 Requires numpy only.
 """

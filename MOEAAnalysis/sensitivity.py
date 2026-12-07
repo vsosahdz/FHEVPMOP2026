@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Reproduce Table 5: how strongly each decision variable drives each objective.
 
-    curl -sLO https://raw.githubusercontent.com/vsosahdz/FHEVPMOP2026/main/ExperimentsMATLAB/Data.csv
-    python3 tools/sensitivity.py Data.csv
+    python3 MOEAAnalysis/sensitivity.py ExperimentsMATLAB/Data.csv
+
+from the root of the artifact repository.
 
 The result that matters: x5 (MaxPmot) is neither a saturation limit on f2 nor an
 influential design variable. Delivered peak power exceeds the nominal rating in
